@@ -1,7 +1,7 @@
 Topics
 * _Azure (azure)_
-* WVD (wvd)
-* Windows (windows)
-* Business (business) also related categories, marketing perhaps?    On hotsheet event for Feb26
-* Dynamics (dynamics)
-* BizApps (bizapps)
+* _WVD (wvd)_
+* _Windows (windows)_
+* _Business (business) also related categories, marketing perhaps?    On hotsheet event for Feb26_
+* _Dynamics (dynamics)_
+* B_izApps (bizapps)_
